@@ -1,16 +1,48 @@
+# Documento de Requisitos
+
 ## Requisitos Funcionais
 
 **Prioridades**: Essencial, Importante e Desejável.
 
-#### 1. [RF001] CRUD de Professores
-    Prioridade: Essencial
-#### 2. [RF002] CRUD de Disciplinas
-    Prioridade: Essencial
-#### 3. [RF003] CRUD de Turmas
-    Prioridade: Essencial
-#### 4. [RF004] CRUD de Salas
-    Prioridade: Essencial
-#### 5. [RF005] CRUD de Eventos 
+### 1. [RF001] CRUD de Professores
+
     Prioridade: Essencial
 
+### 2. [RF002] CRUD de Disciplinas
+
+    Prioridade: Essencial
+
+### 3. [RF003] CRUD de Turmas
+
+    Prioridade: Essencial
+
+### 4. [RF004] CRUD de Salas
+
+    Prioridade: Essencial
+
+### 5. [RF005] CRUD de Eventos
+
+    Prioridade: Essencial
+
+### 6. [RF006] Status das Salas
+
+    Prioridade: Essencial
+
+    Salas devem ter status de disponibilidade para uso em certas datas e horarios
+
+### 7. [RF007]
+
 ## Requisitos Não Funcionais
+
+### 1. [NF001] Autenticação
+
+    Prioridade: Essencial
+
+    O sistema deve fornecer meios para autenticação segura dos usuarios
+
+### 2. [NF002] Restringir Operações
+
+    Prioridade: Essencial
+
+    O sistema deve distinguir entre diferentes níveis de permissões
+    para o uso do sistema, dependendo da função do usuário
