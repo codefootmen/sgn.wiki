@@ -41,9 +41,18 @@
 
     Prioridade: Essencial
 
-### 5. [RF005] CRUD de Eventos
+### 5. [RF005] Cadastro de Eventos
 
     Prioridade: Essencial
+
+    O sistema deve permitir o administrador cadastrar um evento que será realizado nas depêndencias do núcleo
+
+    Incluindo:
+        - Data
+        - Titulo do evento
+        - Sala requisitada
+        - Horário
+        - Responsável
 
 ### 6. [RF006] Status das Salas
 
