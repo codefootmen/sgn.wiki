@@ -23,6 +23,7 @@
 
     Incluindo:
         - Nome
+        - Código de disciplina
         - Quantidade de créditos
 
 ### 3. [RF003] CRUD de Turmas
