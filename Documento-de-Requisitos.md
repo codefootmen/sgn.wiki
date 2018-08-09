@@ -4,9 +4,16 @@
 
 **Prioridades**: Essencial, Importante e Desejável.
 
-### 1. [RF001] CRUD de Professores
+### 1. [RF001] Cadastro de Professores
 
     Prioridade: Essencial
+
+    O sistema deve permitir ao administrador cadastrar os
+    professores do núcleo incluindo:
+      - Nome
+      - Ultimo Nome
+      - Titularidade
+      - SIAPE
 
 ### 2. [RF002] Cadastro de Disciplinas
 
@@ -16,6 +23,7 @@
 
     Incluindo:
         - Nome
+        - Código de disciplina
         - Quantidade de créditos
 
 ### 3. [RF003] Cadastro de Turmas
