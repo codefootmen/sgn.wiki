@@ -8,9 +8,15 @@
 
     Prioridade: Essencial
 
-### 2. [RF002] CRUD de Disciplinas
+### 2. [RF002] Cadastro de Disciplinas
 
     Prioridade: Essencial
+
+    O sistema deve permitir ao administrador cadastrar disciplinas que serão lecionadas no núcleo
+
+    Incluindo:
+        - Nome
+        - Quantidade de créditos
 
 ### 3. [RF003] CRUD de Turmas
 
