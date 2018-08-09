@@ -18,9 +18,17 @@
         - Nome
         - Quantidade de créditos
 
-### 3. [RF003] CRUD de Turmas
+### 3. [RF003] Cadastro de Turmas
 
     Prioridade: Essencial
+
+    O sistema deve permitir ao administrador cadastrar uma turma vinculando a mesma com sua respectiva disciplina e professor responsável
+
+    Incluindo:
+        - Semestre
+        - Professor
+        - Horário
+        - Disciplina
 
 ### 4. [RF004] CRUD de Salas
 
