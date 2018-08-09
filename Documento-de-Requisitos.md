@@ -23,7 +23,6 @@
 
     Incluindo:
         - Nome
-        - Código de disciplina
         - Quantidade de créditos
 
 ### 3. [RF003] Cadastro de Turmas
