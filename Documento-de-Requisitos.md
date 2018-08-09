@@ -30,9 +30,15 @@
 
     Prioridade: Essencial
 
-### 4. [RF004] CRUD de Salas
+### 4. [RF004] Cadastro de Salas
 
     Prioridade: Essencial
+
+    O sistema deve permitir ao administrador cadastrar salas, incluindo:
+
+      - Numero da sala
+      - Numero de lugares na sala
+      - Tipo
 
 ### 5. [RF005] CRUD de Eventos
 
