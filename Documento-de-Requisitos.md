@@ -37,6 +37,13 @@
     O sistema deve fornecer mecanismos para a geração de horarios automática,
     baseando-se nas salas, professores e seus horários disponíveis
 
+### 8. [RF008] Ocupação de Salas
+
+    Prioridade: Essencial
+
+    Salas podem ser ocupadas por turmas ou eventos. Uma vez ocupadas,
+    não poderão ser utilizadas por mais ninguém
+
 ## Requisitos Não Funcionais
 
 ### 1. [NF001] Autenticação
