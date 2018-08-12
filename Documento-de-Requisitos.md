@@ -72,7 +72,7 @@ Salas devem ter status de disponibilidade para uso em certas datas e horarios
 
 ### 7. [RF007] Horarios
 
-Prioridade: Importante
+Prioridade: Desejável
 
 O sistema deve fornecer mecanismos para a geração de horarios automática,
 baseando-se nas salas, professores e seus horários disponíveis
