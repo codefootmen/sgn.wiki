@@ -84,6 +84,16 @@ Prioridade: Essencial
 Salas podem ser ocupadas por turmas ou eventos. Uma vez ocupadas,
 não poderão ser utilizadas por mais ninguém
 
+### 9. [RF009] Geração de Relatorios
+
+Prioridade: Importante
+
+O sistema deve permitir ao administrador a geração dos seguintes relatorios:
+
+- Horarios do departamento
+- Status dos Professores
+- Eventos
+
 ## Requisitos Não Funcionais
 
 ### 1. [NF001] Autenticação
