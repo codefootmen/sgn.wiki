@@ -127,7 +127,7 @@ Incluindo:
 
 Prioridade: Desejável
 
-O sistema deve permitir que os usuários adicionem avisos como convites para casamentos e eventos externos ao núcleo que ficaram disponíveis para o público em geral
+O sistema deve permitir que os usuários adicionem avisos como convites para casamentos e eventos externos ao núcleo que ficaram disponíveis para o público em geral. Avisos de aniversários são gerados automáticamente pelo sistema e exibidos no quadro
 
 Incluíndo:
 
