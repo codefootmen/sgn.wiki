@@ -70,12 +70,17 @@ Prioridade: Essencial
 
 Salas devem ter status de disponibilidade para uso em certas datas e horarios
 
-### 7. [RF007] Horarios
+### 7. [RF007] Horario do Professor
 
 Prioridade: Desejável
 
-O sistema deve fornecer mecanismos para a geração de horarios automática,
-baseando-se nas salas, professores e seus horários disponíveis
+O sistema deve permitir que o professor cadastre seus horários disponiveis para lecionar e dar atendimento para que seja montada a agenda semanal
+
+Incluindo:
+
+- Email do professor
+- SIAPE
+- Horário disponível
 
 ### 8. [RF008] Ocupação de Salas
 
@@ -93,6 +98,17 @@ O sistema deve permitir ao administrador a geração dos seguintes relatorios:
 - Horarios do departamento
 - Status dos Professores
 - Eventos
+
+### 10. [RF010] Horario do Núcleo
+
+Prioridade: Desejável
+
+O sistema deve permitir que o administrador crie e altere a agenda do semanal do núcleo a partir das turmas e horários dos professores
+
+Incluindo:
+
+- Turma
+- Horário dos professores
 
 ## Requisitos Não Funcionais
 
