@@ -123,7 +123,20 @@ Incluindo:
 - Conteúdo do memorando
 - Data
 
-## Requisitos Não Funcionais
+### 12. [RF012] Quadro de Avisos
+
+Prioridade: Desejável
+
+O sistema deve permitir que os usuários adicionem avisos como convites para casamentos e eventos externos ao núcleo que ficaram disponíveis para o público em geral
+
+Incluíndo:
+
+- Data
+- Titulo do aviso
+- Conteúdo do aviso
+- Anexo(s)
+
+### Requisitos Não Funcionais
 
 ### 1. [NF001] Autenticação
 
