@@ -78,8 +78,6 @@ O sistema deve permitir que o professor cadastre seus horários disponiveis para
 
 Incluindo:
 
-- Email do professor
-- SIAPE
 - Horário disponível
 
 ### 8. [RF008] Ocupação de Salas
