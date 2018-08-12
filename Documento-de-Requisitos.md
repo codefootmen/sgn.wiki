@@ -64,11 +64,7 @@ Incluindo:
 - Horário
 - Responsável
 
-### 6. [RF006] Status das Salas
-
-Prioridade: Essencial
-
-Salas devem ter status de disponibilidade para uso em certas datas e horarios
+### 6. [RF006]
 
 ### 7. [RF007] Horario do Professor
 
@@ -84,8 +80,7 @@ Incluindo:
 
 Prioridade: Essencial
 
-Salas podem ser ocupadas por turmas ou eventos. Uma vez ocupadas,
-não poderão ser utilizadas por mais ninguém
+O sistema deve bloquear o administrador de associar alguma sala a uma turma ou evento se já existir algo no horario pretendido.
 
 ### 9. [RF009] Geração de Relatorios
 
