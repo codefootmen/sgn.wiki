@@ -15,6 +15,7 @@ professores do núcleo incluindo:
 - Ultimo Nome
 - Titularidade
 - SIAPE
+- Email
 
 ### 2. [RF002] Cadastro de Disciplinas
 
