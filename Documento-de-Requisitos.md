@@ -110,6 +110,19 @@ Incluindo:
 - Turma
 - Horário dos professores
 
+### 11. [RF011] Envio de Memorandos
+
+Prioridade: Desejável
+
+O sistema deve permitir que o administrador envie memorando para os professores selecionados
+
+Incluindo:
+
+- Professores
+- Assunto
+- Conteúdo do memorando
+- Data
+
 ## Requisitos Não Funcionais
 
 ### 1. [NF001] Autenticação
