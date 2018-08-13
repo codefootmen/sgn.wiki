@@ -157,6 +157,12 @@ Prioridade: Desejável
 
 O sistema deve permitir que o administrador exporte a base de dados do sistema
 
+### 15. [RF015] Exportação de Dados
+
+Prioridade: Desejável
+
+O sistema deve permitir que o administrador exporte as bases de dados cadastradas
+
 ### Requisitos Não Funcionais
 
 ### 1. [NF001] Autenticação
