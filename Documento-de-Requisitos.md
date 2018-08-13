@@ -172,6 +172,12 @@ Incluindo:
 - Professor orientador
 - Aluno(s) responsável(eis)
 
+### 17. [RF017] Cadastrar Estrutura de Horário
+
+Prioridade: Essencial
+
+O sistema deve permitir ao administrador criar e alterar a extrutura de divisão de horários da instituição, incluindo os intervalos em que as salas ficam fechadas
+
 ### Requisitos Não Funcionais
 
 ### 1. [NF001] Autenticação
