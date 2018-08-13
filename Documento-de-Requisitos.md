@@ -164,6 +164,14 @@ Prioridade: Essencial
 
 O sistema deve permitir que os professores cadastrem as atividades de ensino, pesquisa e extensão desenvolvidas no núcleo
 
+Incluindo:
+
+- Titulo da atividade
+- Tipo
+- Área
+- Professor orientador
+- Aluno(s) responsável(eis)
+
 ### Requisitos Não Funcionais
 
 ### 1. [NF001] Autenticação
