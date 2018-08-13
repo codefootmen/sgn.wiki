@@ -81,7 +81,6 @@ Prioridade: Desejável
 
 O sistema deve permitir que o professor cadastre seus horários disponiveis para lecionar e dar atendimento para que seja montada a agenda semanal
 
-
 ### 8. [RF008] Ocupação de Salas
 
 Prioridade: Essencial
