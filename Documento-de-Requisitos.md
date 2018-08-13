@@ -146,6 +146,12 @@ Incluindo:
 - Sala
 - Descrição
 
+### 14. [RF014] Importação de Dados
+
+Prioridade: Desejável
+
+O sistema deve permitir que os usuários importem seus dados de outros bancos como SIGA e SIGAA
+
 ### Requisitos Não Funcionais
 
 ### 1. [NF001] Autenticação
