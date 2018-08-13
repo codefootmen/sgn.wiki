@@ -134,6 +134,18 @@ Incluíndo:
 - Conteúdo do aviso
 - Anexo(s)
 
+### 13. [RF013] Requisições de Manutenção
+
+Prioridade: Desejável
+
+O sistema deve permitir que os professores façam requisições para manutenção de equipamentos e salas no núcleo para o administrador abrir tomar as devidas providências
+
+Incluindo:
+
+- Motivo
+- Sala
+- Descrição
+
 ### Requisitos Não Funcionais
 
 ### 1. [NF001] Autenticação
