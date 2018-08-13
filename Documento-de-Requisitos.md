@@ -152,7 +152,6 @@ Prioridade: Desejável
 
 O sistema deve permitir que os usuários importem seus dados de outros bancos como SIGA e SIGAA
 
-### 15. [RF015] Exportação de Dados
 
 Prioridade: Desejável
 
