@@ -172,6 +172,11 @@ Incluindo:
 - Professor orientador
 - Aluno(s) responsável(eis)
 
+
+Prioridade: Essencial
+
+O sistema deve permitir ao administrador criar e alterar a extrutura de divisão de horários da instituição, incluindo os intervalos em que as salas ficam fechadas
+
 ### Requisitos Não Funcionais
 
 ### 1. [NF001] Autenticação
