@@ -162,11 +162,7 @@ O sistema deve permitir que o administrador exporte as bases de dados cadastrada
 
 Prioridade: Essencial
 
-O sistema deve permitir que os professores cadastrem as atividades de ensino, pesquisa e extensão desenvolvidas no núclo
-
-Prioridade: Desejável
-
-O sistema deve permitir que o administrador exporte a base de dados do sistema
+O sistema deve permitir que os professores cadastrem as atividades de ensino, pesquisa e extensão desenvolvidas no núcleo
 
 ### Requisitos Não Funcionais
 
