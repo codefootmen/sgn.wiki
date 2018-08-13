@@ -101,7 +101,7 @@ O sistema deve permitir ao administrador a geração dos seguintes relatorios:
 
 Prioridade: Desejável
 
-O sistema deve permitir que o administrador crie e altere a agenda do semanal do núcleo a partir das turmas e horários dos professores
+O sistema deve permitir que o administrador crie e altere a agenda semanal do núcleo a partir das turmas e horários dos professores
 
 Incluindo:
 
