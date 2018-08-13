@@ -152,11 +152,21 @@ Prioridade: Desejável
 
 O sistema deve permitir que os usuários importem seus dados de outros bancos como SIGA e SIGAA seguindo alguma formato amplamente usado, como CSV ou JSON
 
-### 15. [RF015] Cadastrar atividades
+### 15. [RF015] Exportação de Dados
+
+Prioridade: Desejável
+
+O sistema deve permitir que o administrador exporte as bases de dados cadastradas
+
+### 16. [RF016] Cadastrar atividades
 
 Prioridade: Essencial
 
 O sistema deve permitir que os professores cadastrem as atividades de ensino, pesquisa e extensão desenvolvidas no núclo
+
+Prioridade: Desejável
+
+O sistema deve permitir que o administrador exporte a base de dados do sistema
 
 ### Requisitos Não Funcionais
 
