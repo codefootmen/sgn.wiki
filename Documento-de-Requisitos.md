@@ -12,7 +12,7 @@ O sistema deve permitir ao administrador cadastrar os
 professores do núcleo incluindo:
 
 - Nome
-- Ultimo Nome
+- Último Nome
 - Titularidade
 - SIAPE
 - Email
@@ -32,8 +32,10 @@ Incluindo:
 ### 3. [RF003] Cadastro de Turmas
 
 Prioridade: Essencial
+
 O sistema deve permitir ao administrador cadastrar uma turma vinculando a mesma com sua respectiva disciplina e professor responsável
-incluindo:
+
+Incluindo:
 
 - Semestre
 - Professor
@@ -44,10 +46,12 @@ incluindo:
 
 Prioridade: Essencial
 
-O sistema deve permitir ao administrador cadastrar salas, incluindo:
+O sistema deve permitir ao administrador cadastrar as salas que compõem o núcleo
 
-- Numero da sala
-- Numero de lugares na sala
+Incluindo:
+
+- Número da sala
+- Quantidade de lugares na sala
 - Tipo
 
 ### 5. [RF005] Cadastro de Eventos
@@ -59,7 +63,7 @@ O sistema deve permitir o administrador cadastrar um evento que será realizado 
 Incluindo:
 
 - Data
-- Titulo do evento
+- Título do evento
 - Sala requisitada
 - Horário
 - Responsável
@@ -79,25 +83,25 @@ Incluindo:
 
 Prioridade: Desejável
 
-O sistema deve permitir que o professor cadastre seus horários disponiveis para lecionar e dar atendimento para que seja montada a agenda semanal
+O sistema deve permitir que o professor cadastre seus horários disponiveis para lecionar e dar atendimento a fim de que seja montada a agenda semanal
 
 ### 8. [RF008] Ocupação de Salas
 
 Prioridade: Essencial
 
-O sistema deve bloquear o administrador de associar alguma sala a uma turma ou evento se já existir algo no horario pretendido.
+O sistema deve bloquear o administrador de associar alguma sala a uma turma ou evento se já existir algo no horario pretendido
 
 ### 9. [RF009] Geração de Relatorios
 
 Prioridade: Importante
 
-O sistema deve permitir ao administrador a geração dos seguintes relatorios:
+O sistema deve permitir ao administrador a geração dos seguintes relatórios:
 
-- Horarios do departamento
+- Horários do departamento
 - Status dos Professores
 - Eventos
 
-### 10. [RF010] Horario do Núcleo
+### 10. [RF010] Horário do Núcleo
 
 Prioridade: Desejável
 
@@ -118,19 +122,19 @@ Incluindo:
 
 - Professores
 - Assunto
-- Conteúdo do memorando
+- Conteúdo
 - Data
 
 ### 12. [RF012] Quadro de Avisos
 
 Prioridade: Desejável
 
-O sistema deve permitir que os usuários adicionem avisos como convites para casamentos e eventos externos ao núcleo que ficaram disponíveis para o público em geral. Avisos de aniversários são gerados automáticamente pelo sistema e exibidos no quadro
+O sistema deve permitir que os usuários adicionem avisos como convites para casamentos e eventos externos ao núcleo que ficarão disponíveis para o público em geral. Avisos de aniversários são gerados automáticamente pelo sistema e exibidos no quadro
 
 Incluíndo:
 
 - Data
-- Titulo do aviso
+- Título do aviso
 - Conteúdo do aviso
 - Anexo(s)
 
@@ -138,7 +142,7 @@ Incluíndo:
 
 Prioridade: Desejável
 
-O sistema deve permitir que os professores façam requisições para manutenção de equipamentos e salas no núcleo para o administrador abrir tomar as devidas providências
+O sistema deve permitir que os professores façam requisições para manutenção de equipamentos e salas no núcleo para o administrador tomar as devidas providências
 
 Incluindo:
 
@@ -166,7 +170,7 @@ O sistema deve permitir que os professores cadastrem as atividades de ensino, pe
 
 Incluindo:
 
-- Titulo da atividade
+- Título da atividade
 - Tipo
 - Área
 - Professor orientador
@@ -187,13 +191,13 @@ Incluindo:
 
 Prioridade: Desejável
 
-O sistema deve permitir ao administrador configurar a forma que serão apresentados os relatórios e horarios, podendo alterar logos, rodapés e cabeçalhos
+O sistema deve permitir ao administrador configurar a forma que serão apresentados os relatórios e horários, podendo alterar logos, rodapés e cabeçalhos
 
 ### 19. [RF019] Propostas
 
 Prioridade: Desejável
 
-O sistema deve permitir aos professores submeterem propostas para posteriormente serem avaliadas pelo administrador e gerado o relatorio (RF009)
+O sistema deve permitir aos professores submeterem propostas para serem avaliadas pelo administrador e gerado o seu relatório (RF009)
 
 ### 20. [RF020] Cadastrar Instituição
 
@@ -222,8 +226,7 @@ O sistema deve fornecer meios para autenticação segura dos usuarios
 
 Prioridade: Essencial
 
-O sistema deve distinguir entre diferentes níveis de permissões
-para o uso do sistema, dependendo da função do usuário
+O sistema deve distinguir entre diferentes níveis de permissões para o uso do sistema, dependendo da função do usuário
 
 ### 3. [NF003] Registro de Atividades
 
