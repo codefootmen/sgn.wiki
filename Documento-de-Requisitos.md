@@ -28,6 +28,7 @@ Incluindo:
 
 - Nome
 - Quantidade de créditos
+- Curso
 
 ### 3. [RF003] Cadastro de Turmas
 
