@@ -186,3 +186,9 @@ Prioridade: Essencial
 
 O sistema deve distinguir entre diferentes níveis de permissões
 para o uso do sistema, dependendo da função do usuário
+
+### 3. [NF003] Registro de Atividades
+
+Prioridade: Essencial
+
+O sistema deve armazenar os registros das atividades de cada usuários para fins de consulta
