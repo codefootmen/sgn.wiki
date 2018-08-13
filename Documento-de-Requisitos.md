@@ -195,6 +195,21 @@ Prioridade: Desejável
 
 O sistema deve permitir aos professores submeterem propostas para posteriormente serem avaliadas pelo administrador e gerado o relatorio (RF009)
 
+### 20. [RF020] Cadastrar Instituição
+
+Prioridade: Essencial
+
+O sistema deve permitir ao administrador cadastrar a instituição à qual o núcleo pertence
+
+Incluindo:
+
+- Nome
+- Campus
+- Logo
+- Endereço
+- Telefone
+- Site
+
 ## Requisitos Não Funcionais
 
 ### 1. [NF001] Autenticação
