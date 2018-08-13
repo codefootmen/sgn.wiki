@@ -189,7 +189,7 @@ Prioridade: Desejável
 
 O sistema deve permitir ao administrador configurar a forma que serão apresentados os relatórios e horarios, podendo alterar logos, rodapés e cabeçalhos
 
-### Requisitos Não Funcionais
+## Requisitos Não Funcionais
 
 ### 1. [NF001] Autenticação
 
