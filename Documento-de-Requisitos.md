@@ -150,7 +150,7 @@ Incluindo:
 
 Prioridade: Desejável
 
-O sistema deve permitir que os usuários importem seus dados de outros bancos como SIGA e SIGAA
+O sistema deve permitir que os usuários importem seus dados de outros bancos como SIGA e SIGAA seguindo alguma formato amplamente usado, como CSV ou JSON
 
 ### Requisitos Não Funcionais
 
