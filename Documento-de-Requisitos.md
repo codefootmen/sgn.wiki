@@ -108,11 +108,11 @@ Incluindo:
 - Turma
 - Horário dos professores
 
-### 11. [RF011] Envio de Memorandos
+### 11. [RF011] Envio de Notificações
 
 Prioridade: Desejável
 
-O sistema deve permitir que o administrador envie memorando para os professores selecionados
+O sistema deve permitir que o administrador envie notificações para os professores selecionados
 
 Incluindo:
 
