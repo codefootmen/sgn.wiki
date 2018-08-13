@@ -152,6 +152,12 @@ Prioridade: Desejável
 
 O sistema deve permitir que os usuários importem seus dados de outros bancos como SIGA e SIGAA
 
+### 15. [RF015] Exportação de Dados
+
+Prioridade: Desejável
+
+O sistema deve permitir que o administrador exporte a base de dados do sistema
+
 ### Requisitos Não Funcionais
 
 ### 1. [NF001] Autenticação
