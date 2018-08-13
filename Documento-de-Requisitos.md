@@ -64,7 +64,16 @@ Incluindo:
 - Horário
 - Responsável
 
-### 6. [RF006]
+### 6. [RF006] Cadastro de Curso
+
+Prioridade: Essencial
+
+O sistema deve permitir que o administrador cadastre os cursos que utilizam as dependencias do núcleo
+
+Incluindo:
+
+- Nome
+- Nível
 
 ### 7. [RF007] Horario do Professor
 
