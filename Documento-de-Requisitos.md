@@ -189,6 +189,12 @@ Prioridade: Desejável
 
 O sistema deve permitir ao administrador configurar a forma que serão apresentados os relatórios e horarios, podendo alterar logos, rodapés e cabeçalhos
 
+### 19. [RF019] Propostas
+
+Prioridade: Desejável
+
+O sistema deve permitir aos professores submeterem propostas para posteriormente serem avaliadas pelo administrador e gerado o relatorio (RF009)
+
 ## Requisitos Não Funcionais
 
 ### 1. [NF001] Autenticação
