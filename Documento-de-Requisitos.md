@@ -50,7 +50,7 @@ O sistema deve permitir ao administrador cadastrar as salas que compõem o núcl
 
 Incluindo:
 
-- Número da sala
+- Código da sala
 - Quantidade de lugares na sala
 - Tipo
 
