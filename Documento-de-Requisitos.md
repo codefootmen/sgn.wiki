@@ -183,6 +183,12 @@ Incluindo:
 - Horário de início e término de aulas
 - Horário de início e término de intervalos
 
+### 18. [RF018] Personalizações
+
+Prioridade: Desejável
+
+O sistema deve permitir ao administrador configurar a forma que serão apresentados os relatórios e horarios, podendo alterar logos, rodapés e cabeçalhos
+
 ### Requisitos Não Funcionais
 
 ### 1. [NF001] Autenticação
