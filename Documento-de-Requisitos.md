@@ -42,6 +42,7 @@ Incluindo:
 - Professor
 - Horário
 - Disciplina
+- Codigo
 
 ### 4. [RF004] Cadastro de Salas
 
