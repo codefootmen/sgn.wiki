@@ -199,6 +199,13 @@ Prioridade: Desejável
 
 O sistema deve permitir aos professores submeterem propostas para serem avaliadas pelo administrador e gerado o seu relatório (RF009)
 
+Incluindo:
+
+- Professor
+- Título da proposta
+- Descrição
+- Motivação
+
 ### 20. [RF020] Cadastrar Instituição
 
 Prioridade: Essencial
