@@ -28,6 +28,7 @@ Incluindo:
 
 - Nome
 - Quantidade de créditos
+- Curso
 
 ### 3. [RF003] Cadastro de Turmas
 
@@ -41,6 +42,7 @@ Incluindo:
 - Professor
 - Horário
 - Disciplina
+- Codigo
 
 ### 4. [RF004] Cadastro de Salas
 
