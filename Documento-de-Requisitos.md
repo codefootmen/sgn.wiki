@@ -43,6 +43,7 @@ Incluindo:
 - Semestre
 - Professor
 - Horário
+- Sala
 - Disciplina
 
 ### Cadastro de Salas
