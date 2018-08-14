@@ -156,18 +156,6 @@ Incluindo:
 - Sala
 - Descrição
 
-### Importação de Dados
-
-Prioridade: Desejável
-
-O sistema deve permitir que os usuários importem seus dados de outros bancos como SIGA e SIGAA seguindo alguma formato amplamente usado, como CSV ou JSON
-
-### Exportação de Dados
-
-Prioridade: Desejável
-
-O sistema deve permitir que o administrador exporte as bases de dados cadastradas
-
 ### Cadastrar atividades
 
 Prioridade: Essencial
