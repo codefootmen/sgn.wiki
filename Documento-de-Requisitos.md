@@ -59,6 +59,17 @@ Incluindo:
 - Tipo
 - Prédio
 
+### Cadastrar Tipos de Salas
+
+Prioridade: Essencial
+
+O sistema deve permitir ao administrador cadastrar os tipos de salas existentes na instituição
+
+Incluindo:
+
+- Código
+- Descrição
+
 ### Cadastro de Eventos
 
 Prioridade: Essencial
