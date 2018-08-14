@@ -4,49 +4,51 @@
 
 **Prioridades**: Essencial, Importante e Desejável.
 
-### Cadastro de Professores
+### Cadastrar Instituição
 
 Prioridade: Essencial
 
-O sistema deve permitir ao administrador cadastrar os
-professores do núcleo incluindo:
-
-- Nome
-- Último Nome
-- Titularidade
-- *SIAPE
-- Email
-- Status
-
-### Cadastro de Disciplinas
-
-Prioridade: Essencial
-
-O sistema deve permitir ao administrador cadastrar disciplinas que serão lecionadas no núcleo
+O sistema deve permitir ao administrador cadastrar a instituição à qual o núcleo pertence
 
 Incluindo:
 
-- *Codigo
+- *CNPJ
 - Nome
-- Quantidade de créditos
-- Curso
+- Campus
+- Logo
+- Endereço
+- Telefone
+- Site
 
-### Cadastro de Turmas
+### Cadastrar Núcleo
 
 Prioridade: Essencial
 
-O sistema deve permitir ao administrador cadastrar uma turma vinculando a mesma com sua respectiva disciplina e professor responsável
+O sistema deve permitir ao administrador cadastrar o Núcleo
 
 Incluindo:
 
-- *Codigo
-- Semestre
-- Professor
-- Horário
-- Sala
-- Disciplina
+- *Código
+- Nome
+- Descrição
+- Coordenador(Professor)
 
-### Cadastro de Salas
+### Cadastrar Prédio
+
+Prioridade: Essencial
+
+O sistema deve permitir ao administrador cadastrar os prédios que fazem partes da instituição
+
+Incluindo:
+
+- *Código
+- Nome
+- Número de salas
+- Número de banheiros
+- Elevador
+- Acessibilidade
+
+### Cadastrar Salas
 
 Prioridade: Essencial
 
@@ -70,7 +72,61 @@ Incluindo:
 - Código
 - Descrição
 
-### Cadastro de Eventos
+### Cadastrar Curso
+
+Prioridade: Essencial
+
+O sistema deve permitir que o administrador cadastre os cursos que utilizam as dependencias do núcleo
+
+Incluindo:
+
+- *Codigo
+- Nome
+- Nível
+
+### Cadastrar Disciplinas
+
+Prioridade: Essencial
+
+O sistema deve permitir ao administrador cadastrar disciplinas que serão lecionadas no núcleo
+
+Incluindo:
+
+- *Codigo
+- Nome
+- Quantidade de créditos
+- Curso
+
+### Cadastrar Professores
+
+Prioridade: Essencial
+
+O sistema deve permitir ao administrador cadastrar os
+professores do núcleo incluindo:
+
+- Nome
+- Último Nome
+- Titularidade
+- *SIAPE
+- Email
+- Status
+
+### Cadastrar Turmas
+
+Prioridade: Essencial
+
+O sistema deve permitir ao administrador cadastrar uma turma vinculando a mesma com sua respectiva disciplina e professor responsável
+
+Incluindo:
+
+- *Codigo
+- Semestre
+- Professor
+- Horário
+- Sala
+- Disciplina
+
+### Cadastrar Eventos
 
 Prioridade: Essencial
 
@@ -85,95 +141,7 @@ Incluindo:
 - Horário
 - Responsável
 
-### Cadastro de Curso
-
-Prioridade: Essencial
-
-O sistema deve permitir que o administrador cadastre os cursos que utilizam as dependencias do núcleo
-
-Incluindo:
-
-- *Codigo
-- Nome
-- Nível
-
-### Horario do Professor
-
-Prioridade: Desejável
-
-O sistema deve permitir que o professor cadastre seus horários disponiveis para lecionar e dar atendimento a fim de que seja montada a agenda semanal
-
-### Ocupação de Salas
-
-Prioridade: Essencial
-
-O sistema deve bloquear o administrador de associar alguma sala a uma turma ou evento se já existir algo no horario pretendido
-
-### Geração de Relatorios
-
-Prioridade: Importante
-
-O sistema deve permitir ao administrador a geração dos seguintes relatórios:
-
-- Horários do departamento
-- Status dos Professores
-- Eventos
-
-### Horário do Núcleo
-
-Prioridade: Desejável
-
-O sistema deve permitir que o administrador crie e altere a agenda semanal do núcleo a partir das turmas e horários dos professores
-
-Incluindo:
-
-- Turma
-- Horário dos professores
-
-### Envio de Notificações
-
-Prioridade: Desejável
-
-O sistema deve permitir que o administrador envie notificações para os professores selecionados
-
-Incluindo:
-
-- Professores
-- Assunto
-- Conteúdo
-- Data
-
-### Quadro de Avisos
-
-Prioridade: Desejável
-
-O sistema deve permitir que os usuários adicionem avisos como convites para casamentos e eventos externos ao núcleo que ficarão disponíveis para o público em geral. Avisos de aniversários são gerados automáticamente pelo sistema e exibidos no quadro
-
-Incluíndo:
-
-- Data
-- Título do aviso
-- Conteúdo do aviso
-- Anexo(s)
-
-### Requisições de Manutenção
-
-Prioridade: Desejável
-
-O sistema deve permitir que os professores façam requisições para manutenção de equipamentos e salas no núcleo para o administrador tomar as devidas providências
-
-Incluindo:
-
-- *Codigo
-- Motivo
-- Prédio
-- Sala
-- Descrição
-- Data
-- Grau de prioridade
-
-
-### Cadastrar atividades
+### Cadastrar Atividades
 
 Prioridade: Essencial
 
@@ -198,7 +166,37 @@ Incluindo:
 - Horário de início e término de aulas
 - Horário de início e término de intervalos
 
-### Propostas
+### Cadastrar Horario do Professor
+
+Prioridade: Desejável
+
+O sistema deve permitir que o professor cadastre seus horários disponiveis para lecionar e dar atendimento a fim de que seja montada a agenda semanal
+
+### Cadastrar Horário do Núcleo
+
+Prioridade: Desejável
+
+O sistema deve permitir que o administrador crie e altere a agenda semanal do núcleo a partir das turmas e horários dos professores
+
+Incluindo:
+
+- Turma
+- Horário dos professores
+
+### Cadastrar Avisos
+
+Prioridade: Desejável
+
+O sistema deve permitir que os usuários adicionem avisos como convites para casamentos e eventos externos ao núcleo que ficarão disponíveis para o público em geral. Avisos de aniversários são gerados automáticamente pelo sistema e exibidos no quadro
+
+Incluíndo:
+
+- Data
+- Título do aviso
+- Conteúdo do aviso
+- Anexo(s)
+
+### Cadastrar Propostas
 
 Prioridade: Desejável
 
@@ -212,36 +210,50 @@ Incluindo:
 - Descrição
 - Motivação
 
-### Cadastrar Instituição
+### Cadastrar Requisições de Manutenção
 
-Prioridade: Essencial
+Prioridade: Desejável
 
-O sistema deve permitir ao administrador cadastrar a instituição à qual o núcleo pertence
-
-Incluindo:
-
-- *CNPJ
-- Nome
-- Campus
-- Logo
-- Endereço
-- Telefone
-- Site
-
-### Cadastrar Prédio
-
-Prioridade: Essencial
-
-O sistema deve permitir ao administrador cadastrar os prédios que fazem partes da instituição
+O sistema deve permitir que os professores façam requisições para manutenção de equipamentos e salas no núcleo para o administrador tomar as devidas providências
 
 Incluindo:
 
-- *Código
-- Nome
-- Número de salas
-- Número de banheiros
-- Elevador
-- Acessibilidade
+- *Codigo
+- Motivo
+- Prédio
+- Sala
+- Descrição
+- Data
+- Grau de prioridade
+
+### Gerar Relatorios
+
+Prioridade: Importante
+
+O sistema deve permitir ao administrador a geração dos seguintes relatórios:
+
+- Horários do departamento
+- Status dos Professores
+- Eventos
+
+### Bloquear Ocupação de Salas
+
+Prioridade: Essencial
+
+O sistema deve bloquear o administrador de associar alguma sala a uma turma ou evento se já existir algo no horario pretendido
+
+### Enviar Notificações
+
+Prioridade: Desejável
+
+O sistema deve permitir que o administrador envie notificações para os professores selecionados
+
+Incluindo:
+
+- Professores
+- Assunto
+- Conteúdo
+- Data
 
 ## Requisitos Não Funcionais
 
