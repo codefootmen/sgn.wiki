@@ -4,7 +4,7 @@
 
 **Prioridades**: Essencial, Importante e Desejável.
 
-### 1. [RF001] Cadastro de Professores
+### Cadastro de Professores
 
 Prioridade: Essencial
 
@@ -18,7 +18,7 @@ professores do núcleo incluindo:
 - Email
 - Status
 
-### 2. [RF002] Cadastro de Disciplinas
+### Cadastro de Disciplinas
 
 Prioridade: Essencial
 
@@ -30,7 +30,7 @@ Incluindo:
 - Quantidade de créditos
 - Curso
 
-### 3. [RF003] Cadastro de Turmas
+### Cadastro de Turmas
 
 Prioridade: Essencial
 
@@ -44,7 +44,7 @@ Incluindo:
 - Disciplina
 - Codigo
 
-### 4. [RF004] Cadastro de Salas
+### Cadastro de Salas
 
 Prioridade: Essencial
 
@@ -56,7 +56,7 @@ Incluindo:
 - Quantidade de lugares na sala
 - Tipo
 
-### 5. [RF005] Cadastro de Eventos
+### Cadastro de Eventos
 
 Prioridade: Essencial
 
@@ -70,7 +70,7 @@ Incluindo:
 - Horário
 - Responsável
 
-### 6. [RF006] Cadastro de Curso
+### Cadastro de Curso
 
 Prioridade: Essencial
 
@@ -81,19 +81,19 @@ Incluindo:
 - Nome
 - Nível
 
-### 7. [RF007] Horario do Professor
+### Horario do Professor
 
 Prioridade: Desejável
 
 O sistema deve permitir que o professor cadastre seus horários disponiveis para lecionar e dar atendimento a fim de que seja montada a agenda semanal
 
-### 8. [RF008] Ocupação de Salas
+### Ocupação de Salas
 
 Prioridade: Essencial
 
 O sistema deve bloquear o administrador de associar alguma sala a uma turma ou evento se já existir algo no horario pretendido
 
-### 9. [RF009] Geração de Relatorios
+### Geração de Relatorios
 
 Prioridade: Importante
 
@@ -103,7 +103,7 @@ O sistema deve permitir ao administrador a geração dos seguintes relatórios:
 - Status dos Professores
 - Eventos
 
-### 10. [RF010] Horário do Núcleo
+### Horário do Núcleo
 
 Prioridade: Desejável
 
@@ -114,7 +114,7 @@ Incluindo:
 - Turma
 - Horário dos professores
 
-### 11. [RF011] Envio de Notificações
+### Envio de Notificações
 
 Prioridade: Desejável
 
@@ -127,7 +127,7 @@ Incluindo:
 - Conteúdo
 - Data
 
-### 12. [RF012] Quadro de Avisos
+### Quadro de Avisos
 
 Prioridade: Desejável
 
@@ -140,7 +140,7 @@ Incluíndo:
 - Conteúdo do aviso
 - Anexo(s)
 
-### 13. [RF013] Requisições de Manutenção
+### Requisições de Manutenção
 
 Prioridade: Desejável
 
@@ -152,19 +152,19 @@ Incluindo:
 - Sala
 - Descrição
 
-### 14. [RF014] Importação de Dados
+### Importação de Dados
 
 Prioridade: Desejável
 
 O sistema deve permitir que os usuários importem seus dados de outros bancos como SIGA e SIGAA seguindo alguma formato amplamente usado, como CSV ou JSON
 
-### 15. [RF015] Exportação de Dados
+### Exportação de Dados
 
 Prioridade: Desejável
 
 O sistema deve permitir que o administrador exporte as bases de dados cadastradas
 
-### 16. [RF016] Cadastrar atividades
+### Cadastrar atividades
 
 Prioridade: Essencial
 
@@ -178,7 +178,7 @@ Incluindo:
 - Professor orientador
 - Aluno(s) responsável(eis)
 
-### 17. [RF017] Cadastrar Estrutura de Horário
+### Cadastrar Estrutura de Horário
 
 Prioridade: Essencial
 
@@ -189,13 +189,13 @@ Incluindo:
 - Horário de início e término de aulas
 - Horário de início e término de intervalos
 
-### 18. [RF018] Personalizações
+### Personalizações
 
 Prioridade: Desejável
 
 O sistema deve permitir ao administrador configurar a forma que serão apresentados os relatórios e horários, podendo alterar logos, rodapés e cabeçalhos
 
-### 19. [RF019] Propostas
+### Propostas
 
 Prioridade: Desejável
 
@@ -208,7 +208,7 @@ Incluindo:
 - Descrição
 - Motivação
 
-### 20. [RF020] Cadastrar Instituição
+### Cadastrar Instituição
 
 Prioridade: Essencial
 
@@ -225,13 +225,13 @@ Incluindo:
 
 ## Requisitos Não Funcionais
 
-### 1. [NF001] Autenticação
+### Autenticação
 
 Prioridade: Essencial
 
 O sistema deve fornecer meios para autenticação segura dos usuarios
 
-### 2. [NF002] Restringir Operações
+### Restringir Operações
 
 Prioridade: Essencial
 
