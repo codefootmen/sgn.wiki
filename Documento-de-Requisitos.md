@@ -193,12 +193,6 @@ Incluindo:
 - Horário de início e término de aulas
 - Horário de início e término de intervalos
 
-### Personalizações
-
-Prioridade: Desejável
-
-O sistema deve permitir ao administrador configurar a forma que serão apresentados os relatórios e horários, podendo alterar logos, rodapés e cabeçalhos
-
 ### Propostas
 
 Prioridade: Desejável
