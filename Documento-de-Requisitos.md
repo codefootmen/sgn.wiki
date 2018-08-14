@@ -223,6 +223,21 @@ Incluindo:
 - Telefone
 - Site
 
+### Cadastrar Prédio
+
+Prioridade: Essencial
+
+O sistema deve permitir ao administrador cadastrar os prédios que fazem partes da instituição
+
+Incluindo:
+
+- *Código
+- Nome
+- Número de salas
+- Número de banheiros
+- Elevador
+- Acessibilidade
+
 ## Requisitos Não Funcionais
 
 ### Autenticação
