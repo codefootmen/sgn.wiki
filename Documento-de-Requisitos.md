@@ -155,8 +155,12 @@ Incluindo:
 
 - *Codigo
 - Motivo
+- Prédio
 - Sala
 - Descrição
+- Data
+- Grau de prioridade
+
 
 ### Cadastrar atividades
 
