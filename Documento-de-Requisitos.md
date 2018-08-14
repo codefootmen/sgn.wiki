@@ -57,6 +57,7 @@ Incluindo:
 - *Codigo
 - Quantidade de lugares na sala
 - Tipo
+- Prédio
 
 ### Cadastro de Eventos
 
