@@ -14,7 +14,7 @@ professores do núcleo incluindo:
 - Nome
 - Último Nome
 - Titularidade
-- SIAPE
+- *SIAPE
 - Email
 - Status
 
@@ -26,6 +26,7 @@ O sistema deve permitir ao administrador cadastrar disciplinas que serão lecion
 
 Incluindo:
 
+- *Codigo
 - Nome
 - Quantidade de créditos
 - Curso
@@ -38,11 +39,11 @@ O sistema deve permitir ao administrador cadastrar uma turma vinculando a mesma 
 
 Incluindo:
 
+- *Codigo
 - Semestre
 - Professor
 - Horário
 - Disciplina
-- Codigo
 
 ### Cadastro de Salas
 
@@ -52,7 +53,7 @@ O sistema deve permitir ao administrador cadastrar as salas que compõem o núcl
 
 Incluindo:
 
-- Código da sala
+- *Codigo
 - Quantidade de lugares na sala
 - Tipo
 
@@ -64,6 +65,7 @@ O sistema deve permitir o administrador cadastrar um evento que será realizado 
 
 Incluindo:
 
+- *Codigo
 - Data
 - Título do evento
 - Sala requisitada
@@ -78,6 +80,7 @@ O sistema deve permitir que o administrador cadastre os cursos que utilizam as d
 
 Incluindo:
 
+- *Codigo
 - Nome
 - Nível
 
@@ -148,6 +151,7 @@ O sistema deve permitir que os professores façam requisições para manutençã
 
 Incluindo:
 
+- *Codigo
 - Motivo
 - Sala
 - Descrição
@@ -203,6 +207,7 @@ O sistema deve permitir aos professores submeterem propostas para serem avaliada
 
 Incluindo:
 
+- *Codigo
 - Professor
 - Título da proposta
 - Descrição
@@ -216,6 +221,7 @@ O sistema deve permitir ao administrador cadastrar a instituição à qual o nú
 
 Incluindo:
 
+- *CNPJ
 - Nome
 - Campus
 - Logo
