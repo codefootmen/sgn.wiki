@@ -84,7 +84,7 @@ Incluindo:
 - Nome
 - Nível
 
-### [RF007] Cadastrar Disciplinas
+### [RF007] Cadastrar Disciplina
 
 Prioridade: Essencial
 
