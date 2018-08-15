@@ -180,6 +180,8 @@ O sistema deve permitir que o administrador crie e altere a agenda semanal do n√
 
 Incluindo:
 
+- Ano
+- Semestre
 - Turma
 - Hor√°rio dos professores
 
