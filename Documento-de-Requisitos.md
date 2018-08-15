@@ -96,6 +96,7 @@ Incluindo:
 - Nome
 - Quantidade de créditos
 - Curso
+- Tipo de sala requerida
 
 ### Cadastrar Professores
 
