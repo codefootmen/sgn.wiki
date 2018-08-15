@@ -4,7 +4,7 @@
 
 **Prioridades**: Essencial, Importante e Desejável.
 
-### Cadastrar Instituição
+### [RF001] Cadastrar Instituição
 
 Prioridade: Essencial
 
@@ -20,7 +20,7 @@ Incluindo:
 - Telefone
 - Site
 
-### Cadastrar Núcleo
+### [RF002] Cadastrar Núcleo
 
 Prioridade: Essencial
 
@@ -33,7 +33,7 @@ Incluindo:
 - Descrição
 - Coordenador(Professor)
 
-### Cadastrar Prédio
+### [RF003] Cadastrar Prédio
 
 Prioridade: Essencial
 
@@ -48,7 +48,7 @@ Incluindo:
 - Elevador
 - Acessibilidade
 
-### Cadastrar Salas
+### [RF004] Cadastrar Salas
 
 Prioridade: Essencial
 
@@ -61,7 +61,7 @@ Incluindo:
 - Tipo
 - Prédio
 
-### Cadastrar Tipos de Salas
+### [RF005] Cadastrar Tipos de Salas
 
 Prioridade: Essencial
 
@@ -72,7 +72,7 @@ Incluindo:
 - Código
 - Descrição
 
-### Cadastrar Curso
+### [RF006] Cadastrar Curso
 
 Prioridade: Essencial
 
@@ -84,7 +84,7 @@ Incluindo:
 - Nome
 - Nível
 
-### Cadastrar Disciplinas
+### [RF007] Cadastrar Disciplinas
 
 Prioridade: Essencial
 
@@ -98,7 +98,7 @@ Incluindo:
 - Curso
 - Tipo de sala requerida
 
-### Cadastrar Professores
+### [RF008] Cadastrar Professores
 
 Prioridade: Essencial
 
@@ -112,7 +112,7 @@ professores do núcleo incluindo:
 - Email
 - Status
 
-### Cadastrar Turmas
+### [RF009] Cadastrar Turmas
 
 Prioridade: Essencial
 
@@ -127,7 +127,7 @@ Incluindo:
 - Sala
 - Disciplina
 
-### Cadastrar Eventos
+### [RF010] Cadastrar Eventos
 
 Prioridade: Essencial
 
@@ -142,7 +142,7 @@ Incluindo:
 - Horário
 - Professor Responsável
 
-### Cadastrar Aluno Bolsista
+### [RF011] Cadastrar Aluno Bolsista
 
 Prioridade: Essencial
 
@@ -155,7 +155,7 @@ Incluindo:
 - Curso
 - Atividade
 
-### Cadastrar Atividades
+### [RF012] Cadastrar Atividades
 
 Prioridade: Essencial
 
@@ -169,7 +169,7 @@ Incluindo:
 - Professor orientador
 - Aluno(s) responsável(eis)
 
-### Cadastrar Estrutura de Horário
+### [RF013] Cadastrar Estrutura de Horário
 
 Prioridade: Essencial
 
@@ -180,13 +180,13 @@ Incluindo:
 - Horário de início e término de aulas
 - Horário de início e término de intervalos
 
-### Cadastrar Horario do Professor
+### [RF014] Cadastrar Horario do Professor
 
 Prioridade: Desejável
 
 O sistema deve permitir que o professor cadastre seus horários disponiveis para lecionar e dar atendimento a fim de que seja montada a agenda semanal
 
-### Cadastrar Horário do Núcleo
+### [RF015] Cadastrar Horário do Núcleo
 
 Prioridade: Desejável
 
@@ -199,7 +199,7 @@ Incluindo:
 - Turma
 - Horário dos professores
 
-### Cadastrar Avisos
+### [RF016] Cadastrar Avisos
 
 Prioridade: Desejável
 
@@ -212,7 +212,7 @@ Incluíndo:
 - Conteúdo do aviso
 - Anexo(s)
 
-### Cadastrar Propostas
+### [RF017] Cadastrar Propostas
 
 Prioridade: Desejável
 
@@ -226,7 +226,7 @@ Incluindo:
 - Descrição
 - Motivação
 
-### Cadastrar Requisições de Manutenção
+### [RF018] Cadastrar Requisições de Manutenção
 
 Prioridade: Desejável
 
@@ -242,7 +242,7 @@ Incluindo:
 - Data
 - Grau de prioridade
 
-### Cadastrar Reuniões
+### [RF019] Cadastrar Reuniões
 
 Prioridade: Desejável
 
@@ -257,7 +257,7 @@ Incluindo:
 - Professores
 - Núcleo
 
-### Gerar Relatorios
+### [RF020] Gerar Relatorios
 
 Prioridade: Importante
 
@@ -267,13 +267,13 @@ O sistema deve permitir ao administrador a geração dos seguintes relatórios:
 - Status dos Professores
 - Eventos
 
-### Bloquear Ocupação de Salas
+### [RF021] Bloquear Ocupação de Salas
 
 Prioridade: Essencial
 
 O sistema deve bloquear o administrador de associar alguma sala a uma turma ou evento se já existir algo no horario pretendido
 
-### Emitir Notificações
+### [RF022] Emitir Notificações
 
 Prioridade: Desejável
 
