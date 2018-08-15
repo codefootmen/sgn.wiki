@@ -139,7 +139,7 @@ Incluindo:
 - Título do evento
 - Sala requisitada
 - Horário
-- Responsável
+- Professor Responsável
 
 ### Cadastrar Aluno Bolsista
 
