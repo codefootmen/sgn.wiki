@@ -112,6 +112,8 @@ professores do núcleo incluindo:
 - Email
 - Status
 
+![](img/RF008_1_cadastro_professor.png?raw=true)
+
 ### [RF009] Cadastrar Turmas
 
 Prioridade: Essencial
