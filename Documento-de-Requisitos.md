@@ -141,6 +141,19 @@ Incluindo:
 - Horário
 - Responsável
 
+### Cadastrar Aluno Bolsista
+
+Prioridade: Essencial
+
+O sistema deve permitir que os professores cadastrem alunos que participam de alguma atividade desenvolvida no nuclo
+
+Incluindo:
+
+- Matricula
+- Nome
+- Curso
+- Atividade
+
 ### Cadastrar Atividades
 
 Prioridade: Essencial
