@@ -232,7 +232,7 @@ Incluindo:
 
 Prioridade: Desejável
 
-O sistema deve permitir que o administrador agende reuniões com os professores do núcleo
+O sistema deve permitir que o administrador cadastre reuniões com os professores do núcleo
 
 Incluindo:
 
