@@ -273,18 +273,16 @@ Prioridade: Essencial
 
 O sistema deve bloquear o administrador de associar alguma sala a uma turma ou evento se já existir algo no horario pretendido
 
-### Enviar Notificações
+### Emitir Notificações
 
 Prioridade: Desejável
 
-O sistema deve permitir que o administrador envie notificações para os professores selecionados
+O sistema deve emitir notificações pertinentes àos usuários
 
 Incluindo:
 
-- Professores
-- Assunto
-- Conteúdo
-- Data
+- Ocupação de alguma sala de aula por um evento que coincida com aula
+- Reunião marcada no núcleo
 
 ## Requisitos Não Funcionais
 
