@@ -228,6 +228,21 @@ Incluindo:
 - Data
 - Grau de prioridade
 
+### Cadastrar Reuniões
+
+Prioridade: Desejável
+
+O sistema deve permitir que o administrador agende reuniões com os professores do núcleo
+
+Incluindo:
+
+- *Código
+- Data
+- Pauta
+- Ata
+- Professores
+- Núcleo
+
 ### Gerar Relatorios
 
 Prioridade: Importante
