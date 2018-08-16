@@ -112,7 +112,8 @@ professores do núcleo incluindo:
 - Email
 - Status
 
-![](img/RF008_1_cadastro_professor.png?raw=true)
+![Image 1](img/RF008_1_cadastro_professor.png?raw=true)
+![Image 2](img/RF008_2_buscar_professor.png?raw=true)
 
 ### [RF009] Cadastrar Turmas
 
