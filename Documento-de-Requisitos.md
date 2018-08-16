@@ -176,12 +176,13 @@ Incluindo:
 
 Prioridade: Essencial
 
-O sistema deve permitir ao administrador criar e alterar a extrutura de divisão de horários da instituição, incluindo os intervalos em que as salas ficam fechadas
+O sistema deve permitir ao administrador cadastrar a extrutura de divisão de horários da instituição, incluindo os intervalos em que as salas ficam fechadas
 
 Incluindo:
 
 - Horário de início e término de aulas
 - Horário de início e término de intervalos
+- Duração da aula
 
 ### [RF014] Cadastrar Horario do Professor
 
