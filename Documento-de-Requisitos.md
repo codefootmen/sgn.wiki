@@ -105,10 +105,10 @@ Prioridade: Essencial
 O sistema deve permitir ao administrador cadastrar os
 professores do núcleo incluindo:
 
+- *SIAPE
 - Nome
 - Último Nome
 - Titularidade
-- *SIAPE
 - Email
 - Status
 
