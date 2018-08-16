@@ -14,10 +14,7 @@ Incluindo:
 
 - *CNPJ
 - Nome
-- Campus
 - Logo
-- Endereço
-- Telefone
 - Site
 
 ### [RF002] Cadastrar Núcleo
