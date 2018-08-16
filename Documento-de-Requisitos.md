@@ -290,6 +290,20 @@ Incluindo:
 - Ocupação de alguma sala de aula por um evento que coincida com aula
 - Reunião marcada no núcleo
 
+### [RF023] Cadastrar Campus
+
+Prioridade: Essencial
+
+O sistema deve permitir ao administrador cadastrar os campus já associado à instituição
+
+Incluindo:
+
+- *Código
+- Instituição
+- Nome
+- Logradouro
+- Telefone
+
 ## Requisitos Não Funcionais
 
 ### Autenticação
