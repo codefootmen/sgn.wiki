@@ -69,7 +69,7 @@ O sistema deve permitir ao administrador cadastrar os tipos de salas existentes 
 
 Incluindo:
 
-- Código
+- *Código
 - Descrição
 
 ### [RF006] Cadastrar Curso
@@ -152,7 +152,7 @@ O sistema deve permitir que os professores cadastrem alunos que participam de al
 
 Incluindo:
 
-- Matricula
+- *Matricula
 - Nome
 - Curso
 - Atividade
@@ -165,6 +165,7 @@ O sistema deve permitir que os professores cadastrem as atividades de ensino, pe
 
 Incluindo:
 
+- *Código
 - Título da atividade
 - Tipo
 - Área
@@ -186,7 +187,7 @@ Incluindo:
 
 Prioridade: Desejável
 
-O sistema deve permitir que o professor cadastre seus horários disponiveis para lecionar e dar atendimento a fim de que seja montada a agenda semanal
+O sistema deve permitir que o professor cadastre seus horários disponíveis para lecionar e dar atendimento a fim de que seja montada a agenda semanal
 
 ### [RF015] Cadastrar Horário do Núcleo
 
