@@ -67,6 +67,7 @@ O sistema deve permitir ao administrador cadastrar os tipos de salas existentes 
 Incluindo:
 
 - *Código
+- Nome
 - Descrição
 
 ### [RF006] Cadastrar Curso
