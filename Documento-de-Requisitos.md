@@ -125,6 +125,7 @@ Incluindo:
 - *Codigo
 - Semestre
 - Professor
+- Turno
 - Horário
 - Sala
 - Disciplina
