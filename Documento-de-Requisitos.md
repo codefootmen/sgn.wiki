@@ -49,6 +49,8 @@ Incluindo:
 - Elevador
 - Acessibilidade
 
+![Image 1](img/RF003_1_cadastrar_predio.png?raw=true)
+
 ### [RF004] Cadastrar Salas
 
 Prioridade: Essencial
