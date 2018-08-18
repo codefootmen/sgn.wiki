@@ -79,6 +79,8 @@ Incluindo:
 - Nome
 - Descrição
 
+![Image 1](img/RF005_1_cadastrar_tipo_de_sala.png?raw=true)
+
 ### [RF006] Cadastrar Curso
 
 Prioridade: Essencial
