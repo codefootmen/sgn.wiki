@@ -109,6 +109,8 @@ Incluindo:
 - Curso
 - Tipo de sala requerida
 
+![Image 1](img/RF007_1_cadastrar_disciplina.png?raw=true)
+
 ### [RF008] Cadastrar Professores
 
 Prioridade: Essencial
