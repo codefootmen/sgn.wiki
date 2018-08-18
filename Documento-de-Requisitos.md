@@ -60,6 +60,7 @@ O sistema deve permitir ao administrador cadastrar as salas que compõem o núcl
 Incluindo:
 
 - *Codigo
+- Numero da sala
 - Quantidade de lugares na sala
 - Tipo
 - Prédio
