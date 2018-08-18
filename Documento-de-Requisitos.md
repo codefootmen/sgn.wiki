@@ -129,7 +129,7 @@ professores do núcleo incluindo:
 ![Image 2](img/RF008_2_buscar_professor.png?raw=true)
 ![Image 3](img/RF008_3_professor_resultado.png?raw=true)
 
-### [RF009] Cadastrar Turmas
+### [RF009] Cadastrar Turma
 
 Prioridade: Essencial
 
