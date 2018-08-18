@@ -28,7 +28,7 @@ O sistema deve permitir ao administrador cadastrar o Núcleo
 Incluindo:
 
 - *Código
-- Nome
+- Area
 - Descrição
 - Coordenador(Professor)
 
