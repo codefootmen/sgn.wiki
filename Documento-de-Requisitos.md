@@ -146,6 +146,8 @@ Incluindo:
 - Sala
 - Disciplina
 
+![Image 1](img/RF009_1_cadastrar_turma.png?raw=true)
+
 ### [RF010] Cadastrar Eventos
 
 Prioridade: Essencial
