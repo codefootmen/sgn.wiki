@@ -17,6 +17,8 @@ Incluindo:
 - Logo
 - Site
 
+![Image 1](img/RF001_1_cadastrar_instituicao.png?raw=true)
+
 ### [RF002] Cadastrar Núcleo
 
 Prioridade: Essencial
