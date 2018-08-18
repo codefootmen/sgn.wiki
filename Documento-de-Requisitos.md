@@ -93,6 +93,8 @@ Incluindo:
 - Nome
 - Nível
 
+![Image 1](img/RF006_1_cadastrar_curso.png?raw=true)
+
 ### [RF007] Cadastrar Disciplina
 
 Prioridade: Essencial
