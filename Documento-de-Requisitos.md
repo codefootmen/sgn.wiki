@@ -32,6 +32,8 @@ Incluindo:
 - Descrição
 - Coordenador(Professor)
 
+![Image 1](img/RF002_1_cadastrar_nucleo.png?raw=true)
+
 ### [RF003] Cadastrar Prédio
 
 Prioridade: Essencial
