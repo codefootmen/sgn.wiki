@@ -65,7 +65,9 @@ Incluindo:
 - Tipo
 - Prédio
 
-### [RF005] Cadastrar Tipos de Salas
+![Image 1](img/RF004_1_cadastrar_sala.png?raw=true)
+
+### [RF005] Cadastrar Tipos de Sala
 
 Prioridade: Essencial
 
