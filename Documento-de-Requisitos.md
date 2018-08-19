@@ -163,6 +163,8 @@ Incluindo:
 - Horário
 - Professor Responsável
 
+![Image 1](img/RF010_1_cadastrar_evento.png?raw=true)
+
 ### [RF011] Cadastrar Aluno Bolsista
 
 Prioridade: Essencial
@@ -175,6 +177,8 @@ Incluindo:
 - Nome
 - Curso
 - Atividade
+
+![Image 1](img/RF011_1_cadastrar_aluno.png?raw=true)
 
 ### [RF012] Cadastrar Atividades
 
@@ -191,6 +195,8 @@ Incluindo:
 - Professor orientador
 - Aluno(s) responsável(eis)
 
+![Image 1](img/RF012_1_cadastrar_atividade.png?raw=true)
+
 ### [RF013] Cadastrar Estrutura de Horário
 
 Prioridade: Essencial
@@ -202,6 +208,8 @@ Incluindo:
 - Horário de início e término de aulas
 - Horário de início e término de intervalos
 - Duração da aula
+
+![Image 1](img/RF013_1_cadastrar_horarios.png?raw=true)
 
 ### [RF014] Cadastrar Horario do Professor
 
@@ -239,7 +247,7 @@ Incluíndo:
 
 Prioridade: Desejável
 
-O sistema deve permitir aos professores submeterem propostas para serem avaliadas pelo administrador e gerado o seu relatório (RF009)
+O sistema deve permitir aos professores submeterem propostas para serem avaliadas pelo administrador e gerado o seu relatório 
 
 Incluindo:
 
@@ -264,6 +272,8 @@ Incluindo:
 - Descrição
 - Data
 - Grau de prioridade
+
+![Image 1](img/RF018_1_requisicao_manutencao.png?raw=true)
 
 ### [RF019] Cadastrar Reuniões
 
