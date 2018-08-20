@@ -290,6 +290,8 @@ Incluindo:
 - Professores
 - Núcleo
 
+![Image 1](img/RF019_1_cadastrar_reuniao.png?raw=true)
+
 ### [RF020] Gerar Relatorios
 
 Prioridade: Importante
@@ -330,6 +332,9 @@ Incluindo:
 - Nome
 - Logradouro
 - Telefone
+
+![Image 1](img/RF023_1_cadastrar_campus.png?raw=true)
+
 
 ## Requisitos Não Funcionais
 
