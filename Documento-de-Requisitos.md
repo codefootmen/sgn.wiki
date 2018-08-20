@@ -247,7 +247,6 @@ Incluíndo:
 
 Prioridade: Desejável
 
-O sistema deve permitir aos professores submeterem propostas para serem avaliadas pelo administrador e gerado o seu relatório 
 
 Incluindo:
 
@@ -334,7 +333,6 @@ Incluindo:
 - Telefone
 
 ![Image 1](img/RF023_1_cadastrar_campus.png?raw=true)
-
 
 ## Requisitos Não Funcionais
 
