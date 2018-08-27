@@ -230,33 +230,8 @@ Incluindo:
 - Turma
 - Horário dos professores
 
-### [RF016] Cadastrar Avisos
 
-Prioridade: Desejável
-
-O sistema deve permitir que os usuários adicionem avisos como convites para casamentos e eventos externos ao núcleo que ficarão disponíveis para o público em geral. Avisos de aniversários são gerados automáticamente pelo sistema e exibidos no quadro
-
-Incluíndo:
-
-- Data
-- Título do aviso
-- Conteúdo do aviso
-- Anexo(s)
-
-### [RF017] Cadastrar Propostas
-
-Prioridade: Desejável
-
-
-Incluindo:
-
-- *Codigo
-- Professor
-- Título da proposta
-- Descrição
-- Motivação
-
-### [RF018] Cadastrar Requisições de Manutenção
+### [RF016] Cadastrar Requisições de Manutenção
 
 Prioridade: Desejável
 
@@ -274,7 +249,7 @@ Incluindo:
 
 ![Image 1](img/RF018_1_requisicao_manutencao.png?raw=true)
 
-### [RF019] Cadastrar Reuniões
+### [RF017] Cadastrar Reuniões
 
 Prioridade: Desejável
 
@@ -291,7 +266,7 @@ Incluindo:
 
 ![Image 1](img/RF019_1_cadastrar_reuniao.png?raw=true)
 
-### [RF020] Gerar Relatorios
+### [RF018] Gerar Relatorios
 
 Prioridade: Importante
 
@@ -301,13 +276,13 @@ O sistema deve permitir ao administrador a geração dos seguintes relatórios:
 - Status dos Professores
 - Eventos
 
-### [RF021] Bloquear Ocupação de Salas
+### [RF019] Bloquear Ocupação de Salas
 
 Prioridade: Essencial
 
 O sistema deve bloquear o administrador de associar alguma sala a uma turma ou evento se já existir algo no horario pretendido
 
-### [RF022] Emitir Notificações
+### [RF020] Emitir Notificações
 
 Prioridade: Desejável
 
@@ -318,7 +293,7 @@ Incluindo:
 - Ocupação de alguma sala de aula por um evento que coincida com aula
 - Reunião marcada no núcleo
 
-### [RF023] Cadastrar Campus
+### [RF021] Cadastrar Campus
 
 Prioridade: Essencial
 
