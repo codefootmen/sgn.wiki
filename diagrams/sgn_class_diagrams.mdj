@@ -135,7 +135,7 @@
 											"top": 286,
 											"width": 78.03173828125,
 											"height": 13,
-											"text": "-cnpj: Long",
+											"text": "-cnpj: String",
 											"horizontalAlignment": 0
 										},
 										{
@@ -381,7 +381,7 @@
 											"top": 302,
 											"width": 102.62255859375,
 											"height": 13,
-											"text": "-id: Long",
+											"text": "-id: String",
 											"horizontalAlignment": 0
 										},
 										{
@@ -695,7 +695,7 @@
 											"top": 46,
 											"width": 174.1416015625,
 											"height": 13,
-											"text": "-id: Long",
+											"text": "-id: String",
 											"horizontalAlignment": 0
 										},
 										{
@@ -958,7 +958,7 @@
 											"top": 238,
 											"width": 144.5234375,
 											"height": 13,
-											"text": "-id: Long",
+											"text": "-id: String",
 											"horizontalAlignment": 0
 										},
 										{
@@ -1187,7 +1187,7 @@
 											"top": 486,
 											"width": 108.3798828125,
 											"height": 13,
-											"text": "-id: Long",
+											"text": "-id: String",
 											"horizontalAlignment": 0
 										},
 										{
@@ -1416,7 +1416,7 @@
 											"top": 590,
 											"width": 186.42431640625,
 											"height": 13,
-											"text": "-id: Long",
+											"text": "-id: String",
 											"horizontalAlignment": 0
 										},
 										{
@@ -1628,7 +1628,7 @@
 											"top": 718,
 											"width": 72.236328125,
 											"height": 13,
-											"text": "-id: Long",
+											"text": "-id",
 											"horizontalAlignment": 0
 										},
 										{
@@ -1874,7 +1874,7 @@
 											"top": 606,
 											"width": 171.9833984375,
 											"height": 13,
-											"text": "-id: Long",
+											"text": "-id: String",
 											"horizontalAlignment": 0
 										},
 										{
@@ -2298,7 +2298,7 @@
 											"top": 46,
 											"width": 97.67138671875,
 											"height": 13,
-											"text": "-id: Long",
+											"text": "-id: String",
 											"horizontalAlignment": 0
 										},
 										{
@@ -2561,7 +2561,7 @@
 											"top": 446,
 											"width": 63.2353515625,
 											"height": 13,
-											"text": "-id: Long",
+											"text": "-id: String",
 											"horizontalAlignment": 0
 										},
 										{
@@ -2790,7 +2790,7 @@
 											"top": 702,
 											"width": 184.970703125,
 											"height": 13,
-											"text": "-id: Long",
+											"text": "-id: String",
 											"horizontalAlignment": 0
 										},
 										{
@@ -3019,7 +3019,7 @@
 											"top": 294,
 											"width": 124.9853515625,
 											"height": 13,
-											"text": "-siape: Long",
+											"text": "-siape: String",
 											"horizontalAlignment": 0
 										}
 									],
@@ -3214,7 +3214,7 @@
 											"top": 62,
 											"width": 192.92431640625,
 											"height": 13,
-											"text": "-id: Long",
+											"text": "-id: String",
 											"horizontalAlignment": 0
 										},
 										{
@@ -3443,7 +3443,7 @@
 											"top": 286,
 											"width": 73.353515625,
 											"height": 13,
-											"text": "-id: Long",
+											"text": "-id: String",
 											"horizontalAlignment": 0
 										},
 										{
@@ -3706,7 +3706,7 @@
 											"top": 150,
 											"width": 108.3798828125,
 											"height": 13,
-											"text": "-id: Long",
+											"text": "-id: String",
 											"horizontalAlignment": 0
 										},
 										{
@@ -13511,7 +13511,7 @@
 							},
 							"name": "cnpj",
 							"visibility": "private",
-							"type": "Long"
+							"type": "String"
 						},
 						{
 							"_type": "UMLAttribute",
@@ -13651,7 +13651,7 @@
 							},
 							"name": "id",
 							"visibility": "private",
-							"type": "Long"
+							"type": "String"
 						},
 						{
 							"_type": "UMLAttribute",
@@ -13833,7 +13833,7 @@
 							},
 							"name": "id",
 							"visibility": "private",
-							"type": "Long"
+							"type": "String"
 						},
 						{
 							"_type": "UMLAttribute",
@@ -14015,7 +14015,7 @@
 							},
 							"name": "id",
 							"visibility": "private",
-							"type": "Long"
+							"type": "String"
 						},
 						{
 							"_type": "UMLAttribute",
@@ -14117,7 +14117,7 @@
 							},
 							"name": "id",
 							"visibility": "private",
-							"type": "Long"
+							"type": "String"
 						},
 						{
 							"_type": "UMLAttribute",
@@ -14249,7 +14249,7 @@
 							},
 							"name": "id",
 							"visibility": "private",
-							"type": "Long"
+							"type": "String"
 						},
 						{
 							"_type": "UMLAttribute",
@@ -14431,7 +14431,7 @@
 							},
 							"name": "id",
 							"visibility": "private",
-							"type": "Long"
+							"type": ""
 						},
 						{
 							"_type": "UMLAttribute",
@@ -14481,7 +14481,7 @@
 							},
 							"name": "id",
 							"visibility": "private",
-							"type": "Long"
+							"type": "String"
 						},
 						{
 							"_type": "UMLAttribute",
@@ -14650,7 +14650,7 @@
 							},
 							"name": "id",
 							"visibility": "private",
-							"type": "Long"
+							"type": "String"
 						},
 						{
 							"_type": "UMLAttribute",
@@ -14802,7 +14802,7 @@
 							},
 							"name": "id",
 							"visibility": "private",
-							"type": "Long"
+							"type": "String"
 						},
 						{
 							"_type": "UMLAttribute",
@@ -14962,7 +14962,7 @@
 							},
 							"name": "id",
 							"visibility": "private",
-							"type": "Long"
+							"type": "String"
 						},
 						{
 							"_type": "UMLAttribute",
@@ -15107,7 +15107,7 @@
 							},
 							"name": "siape",
 							"visibility": "private",
-							"type": "Long"
+							"type": "String"
 						}
 					]
 				},
@@ -15158,7 +15158,7 @@
 							},
 							"name": "id",
 							"visibility": "private",
-							"type": "Long"
+							"type": "String"
 						},
 						{
 							"_type": "UMLAttribute",
@@ -15285,7 +15285,7 @@
 							},
 							"name": "id",
 							"visibility": "private",
-							"type": "Long"
+							"type": "String"
 						},
 						{
 							"_type": "UMLAttribute",
@@ -15345,7 +15345,7 @@
 							},
 							"name": "id",
 							"visibility": "private",
-							"type": "Long"
+							"type": "String"
 						},
 						{
 							"_type": "UMLAttribute",
